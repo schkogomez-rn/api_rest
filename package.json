@@ -1,18 +1,16 @@
 {
-  "name": "api_rest",
+  "name": "api-loja-postgres",
   "version": "1.0.0",
-  "main": "index.js",
-  "dependencies": {
-    "expo": "~58.1.3",
-    "expo-status-bar": "~58.0.6",
-    "react": "19.3.0",
-    "react-native": "0.88.2"
-  },
+  "description": "API REST de Produtos e Pedidos em camadas com Node.js, Express e PostgreSQL (Aula 10)",
+  "main": "src/server.js",
   "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
   },
-  "private": true
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "pg": "^8.13.1"
+  }
 }
